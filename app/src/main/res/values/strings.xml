@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CampusEvent</string>
+
+    <string-array name="majors">
+        <item>Select Major</item>
+        <item>Computer Science</item>
+        <item>Information Systems</item>
+        <item>Business</item>
+        <item>Design</item>
+        <item>Accounting</item>
+    </string-array>
+</resources>

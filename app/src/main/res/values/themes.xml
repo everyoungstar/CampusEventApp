@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CampusEvent" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#713B4B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#A65F70</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#29252A</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.CampusEvent.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.CampusEvent.Medium</item>
+    </style>
+
+    <style name="ShapeAppearance.CampusEvent.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">4dp</item>
+    </style>
+    <style name="ShapeAppearance.CampusEvent.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">4dp</item>
+    </style>
+
+    <style name="Theme.CampusEvent" parent="Base.Theme.CampusEvent" />
+</resources>
